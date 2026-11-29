@@ -1,0 +1,11 @@
+# Wordle Help
+Independent 5-letter Wordle solver and spoiler-light hint guides. Not affiliated with The New York Times.
+https://mtansari8765lab.github.io/wordle-help/
+https://mtansari8765lab.github.io/wordle-help/wordle-hint-today/
+https://mtansari8765lab.github.io/wordle-help/5-letter-wordle-help/
+https://mtansari8765lab.github.io/wordle-help/how-it-works/
+https://mtansari8765lab.github.io/wordle-help/privacy/
+https://mtansari8765lab.github.io/wordle-help/contact/
+https://mtansari8765lab.github.io/wordle-help/terms/
+
+Wordle Help provides a browser-local five-letter solver using green, yellow and gray tile constraints, repeated-letter count logic, candidate ranking and spoiler-light hints. It does not publish official daily answers.

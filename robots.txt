@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mtansari8765lab.github.io/wordle-help/sitemap.xml
